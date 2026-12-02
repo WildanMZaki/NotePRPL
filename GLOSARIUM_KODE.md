@@ -1,6 +1,6 @@
 # Glosarium Kode SILAPUS
 
-Daftar awalan kode yang dipakai di artefak M01 sampai M11. Kolom "Asal" menunjuk modul atau dokumen tempat kode itu pertama kali dibuat. Pola nomor: `nn` berarti dua digit (01, 02, ...).
+Daftar awalan kode yang dipakai di artefak M01 sampai M12. Kolom "Asal" menunjuk modul atau dokumen tempat kode itu pertama kali dibuat. Pola nomor: `nn` berarti dua digit (01, 02, ...).
 
 ## 1. Elemen analisis (isi sistem)
 
@@ -22,6 +22,8 @@ Daftar awalan kode yang dipakai di artefak M01 sampai M11. Kolom "Asal" menunjuk
 | `TBD-nn` | Hal yang belum diputuskan (to be determined) | TBD-03 batas rentang laporan | M05, M09 |
 | `ACT-nn` | Aktor use case | ACT-04 Sistem Akademik | M10 |
 | `UC-nn` | Use case | UC-06 Mencatat Pengembalian Buku | M10 |
+| `CC-nn` | Kandidat kelas konseptual beserta keputusannya (kelas, atribut, dipecah, ditolak) | CC-09 Pembayaran denda menjadi atribut Denda | M12 |
+| `AS-nn` | Asosiasi antarkelas di model domain | AS-02 Peminjaman mencatat Eksemplar | M12 |
 
 ## 2. Hasil review, audit, dan keputusan
 
@@ -41,6 +43,9 @@ Daftar awalan kode yang dipakai di artefak M01 sampai M11. Kolom "Asal" menunjuk
 | `WT-nn` | Temuan walkthrough skenario | M11 |
 | `OI-nn` | Open issue SRS v0.1 | M09 SRS Lampiran |
 | `OI-11-nn` | Open issue dari skenario M11 | M11 |
+| `DV-nn` | Temuan validasi model domain lewat penelusuran skenario | M12 |
+| `OI-12-nn` | Open issue dari model domain | M12 |
+| `U-nn` | Usulan keputusan pemodelan untuk direview kelompok (dokumen internal) | M12 |
 
 ## 3. Pengujian
 
@@ -73,3 +78,6 @@ Daftar awalan kode yang dipakai di artefak M01 sampai M11. Kolom "Asal" menunjuk
 - `OI-nn` (SRS v0.1) berbeda dengan `OI-11-nn` (skenario M11).
 - `TC-nn` (PSpec M06) berbeda dengan `TC-UCnn-nn` (skenario M11).
 - `D1` (data store) bukan `DD-01` (kamus data sebagai configuration item).
+- `AS-nn` (asosiasi M12) berbeda dengan `ASM-nn` (asumsi SRS).
+- `U-nn` (usulan keputusan M12) berbeda dengan `UC-nn` (use case).
+- `DV-nn` (temuan validasi domain M12) bukan `D1` s.d. `D3` (data store).
